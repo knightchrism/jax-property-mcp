@@ -2,7 +2,7 @@
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/knightchrism/jax-property-mcp/badge)](https://scorecard.dev/viewer/?uri=github.com/knightchrism/jax-property-mcp)
 
-**Ask plain-English questions about Jacksonville property, flood risk and sales &mdash; answered by a local AI agent through tested MCP tools over PostGIS.**
+**Ask questions about Jacksonville property, flood risk and sales &mdash; answered by a local AI agent through tested MCP tools over PostGIS.**
 
 <p>
   <a href="LICENSE"><img alt="License: All rights reserved" src="https://img.shields.io/badge/license-All%20rights%20reserved-00e5ff?style=flat-square"></a>
